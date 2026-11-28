@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yifeng Mao</title>
+<meta name="description" content="Yifeng Mao, undergraduate researcher in LLM serving systems, agent execution systems, and systems security.">
+<style>
+  :root { --fg:#1f2328; --muted:#59636e; --accent:#8c1515; --line:#e5e7eb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+         color:var(--fg); line-height:1.6; background:#fff; }
+  main { max-width:820px; margin:0 auto; padding:48px 24px 64px; }
+  h1 { font-size:2rem; margin:0 0 4px; }
+  h2 { font-size:1.2rem; margin:40px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .sub { color:var(--muted); margin:0 0 12px; }
+  .links a { margin-right:16px; font-weight:500; }
+  ul { padding-left:20px; margin:0; }
+  li { margin-bottom:10px; }
+  .pub { margin-bottom:18px; }
+  .pub .title { font-weight:600; }
+  .pub .meta { color:var(--muted); }
+  .pub .btns a { display:inline-block; font-size:.85rem; border:1px solid var(--accent); border-radius:4px;
+                 padding:0 8px; margin:4px 6px 0 0; }
+  .tag { display:inline-block; font-size:.75rem; background:#f3f4f6; color:var(--muted); border-radius:4px;
+         padding:0 6px; margin-left:4px; }
+  .exp { display:flex; justify-content:space-between; gap:12px; }
+  .exp > span:first-child { flex:1 1 auto; min-width:0; }
+  .exp .when { color:var(--muted); white-space:nowrap; flex:0 0 auto; }
+  @media (max-width:600px) { .exp { flex-direction:column; gap:0; } }
+  footer { margin-top:48px; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Yifeng Mao</h1>
+<p class="sub">B.Eng. in Electronic and Information Engineering, Beijing University of Technology (expected June 2027)</p>
+<p class="links">
+  <a href="mailto:YifengMao1108@outlook.com">Email</a>
+  <a href="files/Yifeng_Mao_CV.pdf" target="_blank" rel="noopener">CV</a>
+  <a href="https://github.com/BoOgeRr">GitHub</a>
+</p>
+
+<p>I study how to build AI systems that use limited resources efficiently while remaining dependable in practice.
+My recent work covers LLM serving, agent execution systems, and systems security. I have worked with
+Prof. Yukui Luo at Binghamton University on the security of KV cache reload in vLLM and LMCache, and with
+Prof. Hao Wang at Stevens Institute of Technology on state management for agent sandboxes.</p>
+
+<h2>Publications and Manuscripts</h2>
+
+<div class="pub">
+  <div class="title">KVMirage: Cross-User Leakage and Silent Corruption via Untrusted KV Connectors</div>
+  <div><b>Yifeng Mao</b>, et al.</div>
+  <div class="meta">IEEE Symposium on Security and Privacy (S&amp;P 2027). Under review.</div>
+  <div class="btns"><a href="files/KVMirage_preprint.pdf" target="_blank" rel="noopener">PDF</a></div>
+</div>
+
+<div class="pub">
+  <div class="title">FENAS: A Few-Shot Meta-Ensembling Framework for Efficient Neural Architecture Search with Synergized Zero-Cost Proxies</div>
+  <div><b>Yifeng Mao</b>, Yuze Feng, Yutong Shen, Liyang Gao, Zhixiang He</div>
+  <div class="meta">International Conference on Neural Information Processing (ICONIP 2026), Springer CCIS. Accepted, to appear.</div>
+  <div class="btns"><a href="https://arxiv.org/pdf/2610.15307" target="_blank" rel="noopener">PDF</a><a href="https://arxiv.org/abs/2610.15307">arXiv</a></div>
+</div>
+
+<div class="pub">
+  <div class="title">PAG-Agent: Zero-Shot Personalized Music Album Generation via Aesthetic Profile Distillation</div>
+  <div><b>Yifeng Mao</b>, Ziye Wang, Yutong Shen, Feiran Liu, Wenjuan Han</div>
+  <div class="meta">IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2027). Under review.</div>
+  <div class="btns"><a href="https://arxiv.org/pdf/2610.14508" target="_blank" rel="noopener">PDF</a><a href="https://arxiv.org/abs/2610.14508">arXiv</a></div>
+</div>
+
+<h2>Research Experience</h2>
+<ul>
+  <li><div class="exp"><span><b>Binghamton University</b>, Research Intern (remote), advised by Prof. Yukui Luo</span><span class="when">May 2026 – Nov. 2026</span></div>
+    Led KVMirage as first author. Found that vLLM resumes a request once a KV connector reports reload completion
+    without verifying that the request's own KV reached its GPU blocks, demonstrated cross-user leakage across
+    single-instance, multi-instance LMCache, and disaggregated serving, prototyped engine-side KV verification,
+    and disclosed the flaws to the vLLM and LMCache maintainers.</li>
+  <li><div class="exp"><span><b>Stevens Institute of Technology</b>, Research Intern (remote), advised by Prof. Hao Wang</span><span class="when">June 2026 – Nov. 2026</span></div>
+    Designed a state graph that converges equivalent agent branches and merges compatible changes, and showed that
+    restoring an agent's environment without its matching LLM history can derail execution.</li>
+  <li><div class="exp"><span><b>FENAS</b>, Lead Researcher, advised by Dr. Zhixiang He</span><span class="when">Feb. 2026 – June 2026</span></div>
+    Few-shot neural architecture performance prediction from grouped zero-cost proxies.</li>
+  <li><div class="exp"><span><b>PAG-Agent</b>, Lead Researcher, advised by Prof. Wenjuan Han (Beijing Jiaotong University)</span><span class="when">Nov. 2025 – Feb. 2026</span></div>
+    Agentic framework that turns user preferences into structured generation policies, with the Personal-100 dataset and the PA-Eval metric.</li>
+</ul>
+
+<h2>Industry Experience</h2>
+<ul>
+  <li><div class="exp"><span><b>Ericsson</b>, AI Intern, Software R&amp;D, Beijing</span><span class="when">July 2025 – Oct. 2025</span></div>
+    Fault prediction with attention LSTM models and HDBSCAN clustering on base station alarm logs.</li>
+</ul>
+
+<h2>Beyond Research</h2>
+<p>Trip leader of the Junye Hiking Club at Beijing University of Technology. I summited Wukuchu Peak (5,526 m) on a self-supported club ascent in 2024.</p>
+
+<footer>Last updated November 2026</footer>
+</main>
+</body>
+</html>
